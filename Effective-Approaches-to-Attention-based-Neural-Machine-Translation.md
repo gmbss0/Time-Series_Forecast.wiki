@@ -6,3 +6,6 @@ The paper proposes several new strategies on how to improve state-of-the-art res
 
 ## Alignment function
 
+## References
+* [Effective Approaches to Attention based Neural Machine Translation](https://arxiv.org/abs/1508.04025)
+* [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473)
