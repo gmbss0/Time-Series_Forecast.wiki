@@ -7,6 +7,7 @@ The general model architecture is shown in the image below, where an encoder-dec
 ![NMT Architecture](https://user-images.githubusercontent.com/62936465/102717235-47867100-42e1-11eb-9e0b-83318a6a4296.png)
 
 When predicting the output word at time step *t* a so called context vector is computed from the decoder hidden state *h_t* and all input encoder hidden states *h_s*. This context vector is computed as a weighted sum of the hidden encoder states. The weights used for this sum are the attention weights. 
+
 ![Attention](https://user-images.githubusercontent.com/62936465/102717273-8caaa300-42e1-11eb-911d-95d688128d40.png)
 
 These attention weights are determined by taking the softmax of so-called alignment scores. Here, one alignment score between decoder state and each of the individual encoder states is calculated. The authors examine three different alignment scores in their experiments (see paper for detailed results of different alignment functions):
