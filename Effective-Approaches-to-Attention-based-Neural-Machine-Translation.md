@@ -20,7 +20,7 @@ The context vector *c_t* is subsequently concatenated with the hidden decoder st
 ## Comparison to [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473)
 The work done by the authors differs from Bahdanau et al. (2015) in following points:
 * use only top-layer encoder and decoder states
-* simplify computation path: use current hidden state *h_t* and not previous state *h_t-1*
+* simplify computation pathby using current hidden state *h_t* instead of previous state *h_t-1*
 * experiment with more alignment functions
 
 ## References
