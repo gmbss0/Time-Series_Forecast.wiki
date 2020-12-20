@@ -4,6 +4,7 @@ The paper proposes several new strategies on how to improve state-of-the-art res
 
 ## Model architecture
 The general model architecture is shown in the image below, where an encoder-decoder recurrent arrchitecture is used. The encoder is shown in blue and the decoder in red. The implementation of the paper is independent from the choice of the actual recurrent cell (classic RNN, GRU, LSTM...).
+
 ![NMT Architecture](https://user-images.githubusercontent.com/62936465/102717235-47867100-42e1-11eb-9e0b-83318a6a4296.png)
 
 When predicting the output word at time step *t* a so called context vector is computed from the decoder hidden state *h_t* and all input encoder hidden states *h_s*. This context vector is computed as a weighted sum of the hidden encoder states. The weights used for this sum are the attention weights. 
