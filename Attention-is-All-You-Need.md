@@ -15,7 +15,7 @@ The transformer model consists of an encoding (left block) and a decoding part (
 
 ## Multi-Head-Attention
 <p align="center">
- <img src=https://user-images.githubusercontent.com/62936465/102719306-a5b95100-42ed-11eb-8233-ebad4a28f812.png>
+ <img src=https://user-images.githubusercontent.com/62936465/102719376-06e12480-42ee-11eb-8316-12bb7156b15d.png>
 </p>
 
 ## References
