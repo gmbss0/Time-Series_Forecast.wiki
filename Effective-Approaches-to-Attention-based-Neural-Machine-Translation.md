@@ -5,6 +5,8 @@ The paper proposes several new strategies on how to improve state-of-the-art res
 ## Model architecture
 ![NMT Architecture](https://user-images.githubusercontent.com/62936465/102717235-47867100-42e1-11eb-9e0b-83318a6a4296.png)
 
+![Attention](https://user-images.githubusercontent.com/62936465/102717273-8caaa300-42e1-11eb-911d-95d688128d40.png)
+
 ## Alignment function
 
 ## References
