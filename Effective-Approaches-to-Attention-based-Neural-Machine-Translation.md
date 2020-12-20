@@ -18,12 +18,15 @@ When predicting the output word at time step *t* a so called context vector is c
 
 These attention weights are determined by taking the softmax of so-called alignment scores. Here, one alignment score between decoder state and each of the individual encoder states is calculated. The authors examine three different alignment scores in their experiments (see paper for detailed results of different alignment functions):
 
-
-![Alignment](https://user-images.githubusercontent.com/62936465/102717924-97ffcd80-42e5-11eb-801e-9c53585a6952.png)
+<p align ="center">
+ <img src=https://user-images.githubusercontent.com/62936465/102717924-97ffcd80-42e5-11eb-801e-9c53585a6952.png>
+</p>
 
 The context vector *c_t* is subsequently concatenated with the hidden decoder state *h_t* and fed into a dense layer with tanh activation. This so-called attentional vector is finally fed into a softmax layer to predict the word to output at the current time step. Moreover, the attentional vector is fed into the input decoder state at the next time step *t+1*.
 
-![Input-Feeding](https://user-images.githubusercontent.com/62936465/102717308-c24f8c00-42e1-11eb-809e-158220aaaa99.png)
+<p align ="center">
+ <img src=https://user-images.githubusercontent.com/62936465/102717308-c24f8c00-42e1-11eb-809e-158220aaaa99.png>
+</p>
 
 ## Comparison to [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473)
 The work done by the authors differs from Bahdanau et al. (2015) in following points:
