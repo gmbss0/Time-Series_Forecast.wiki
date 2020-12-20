@@ -9,11 +9,16 @@ The transformer model consists of an encoding (left block) and a decoding part (
 </p>
 
 ## Scaled-Dot-Product Attention
-
-
+<p align="center">
+ <img src=https://user-images.githubusercontent.com/62936465/102719306-a5b95100-42ed-11eb-8233-ebad4a28f812.png>
+</p>
 
 ## Multi-Head-Attention
+<p align="center">
+ <img src=https://user-images.githubusercontent.com/62936465/102719306-a5b95100-42ed-11eb-8233-ebad4a28f812.png>
+</p>
 
 ## References
 * [Attention is All You Need (2017)](https://arxiv.org/abs/1706.03762)
+* [Transformer model for language understanding](https://www.tensorflow.org/tutorials/text/transformer)
 * [The illustrated Transformer](http://jalammar.github.io/illustrated-transformer)
