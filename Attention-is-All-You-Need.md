@@ -32,6 +32,7 @@ The outputs of the *h* different heads are concatenated and passed through a lin
 <p align="center">
  <img src=https://user-images.githubusercontent.com/62936465/102720058-2f6b1d80-42f2-11eb-9d0c-05272fbe5869.png>
 </p>
+
 ## References
 * [Attention is All You Need (2017)](https://arxiv.org/abs/1706.03762)
 * [Transformer model for language understanding](https://www.tensorflow.org/tutorials/text/transformer)
