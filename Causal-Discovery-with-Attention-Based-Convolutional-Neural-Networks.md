@@ -4,7 +4,7 @@ The authors propose a deep learning framework for learning causal graph structur
 
 ## Framework
 The framework consists of following steps:
-1. Time -Series Prediction
+1. Time-Series Prediction
 2. Attention Interpretation
 3. Causal Validation 
 4. Delay descovery
