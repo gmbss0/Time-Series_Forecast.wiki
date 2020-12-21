@@ -16,7 +16,7 @@ Each time series prediction uses the same architecture but predicts a different 
 </p>
 
 
-The attention mechanism for each network (one per n target time-series) consists of an attention vecot of dimension 1 x n that is elementwise multiplied with the n input time series (each feature is scaled by a an attention score a, where each network has an individual attention vector). Thus, the attention score can be used to interpret how much the nwtwork is attending to an input for predicting an output, where  a high attention score means that the target might be caused by the respective input. All attention scores are initialized with 1 and are trained using backprop by increasing or decreasing the attention scores. The attention scores are subsequently interpreted after training to identify potential causal relations. 
+The attention mechanism for each network (one per n target time-series) consists of an attention vector of dimension 1 x n that is elementwise multiplied with the n input time series (each feature is scaled by a an attention score a, where each network has an individual attention vector). Thus, the attention score can be used to interpret how much the nwtwork is attending to an input for predicting an output, where  a high attention score means that the target might be caused by the respective input. All attention scores are initialized with 1 and are trained using backprop by increasing or decreasing the attention scores. The attention scores are subsequently interpreted after training to identify potential causal relations. 
 
 <p align="center">
  <img src=https://user-images.githubusercontent.com/62936465/102787661-b6c39a00-43a1-11eb-89d2-d2270994a9f0.png>
