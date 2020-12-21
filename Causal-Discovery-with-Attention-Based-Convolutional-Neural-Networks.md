@@ -9,7 +9,7 @@ The framework consists of following steps:
 3. Causal Validation 
 4. Delay descovery
 
-Each time series prediction uses the same architecture but predicts a different target.  Here, a generic TCN architecture is chosen, where PReLU is used instead of ReLU. It is worth mentioning that the target time-series itself is used as input to each network to discover self-causation as well. Moreover, each input feature is passed individually through a different TCN. The output channels of each TCN are subsequently merged by using a 1x1 pointwise convolution. This is to be able to interpret the realation between individual inputs and target without mixing the inputs.  
+Each time series prediction uses the same architecture but predicts a different target.  Here, a generic TCN architecture is chosen, where PReLU is used instead of ReLU. It is worth mentioning that the target time-series itself is used as input to each network to discover self-causation as well. Moreover, each input feature is passed individually through a different TCN. The output channels of each TCN are subsequently merged by using a 1x1 pointwise convolution. This is to be able to interpret the relation between individual inputs and target without mixing the inputs.  
 
 <p align="center">
  <img src=https://user-images.githubusercontent.com/62936465/102787440-60565b80-43a1-11eb-89c2-9e63f5811abe.png>
