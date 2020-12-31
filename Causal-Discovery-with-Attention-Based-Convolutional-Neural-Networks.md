@@ -1,5 +1,5 @@
 ## Overview
-The authors propose a deep learning framework for learning causal graph structure in observational time series data. The proposed framework, referred to as TCDF uses attention-based convolutional neural networks. The framework can be used not only for discoverig causal relations but also for determining the time-delay between cause and effect. TCDF consists of multiple CNN's, where each network recieves all input time series and each network is then trained to predict a different time series, based on all input time series. E.g. network 1 will predict feature 1 from feature 1-n, network 2 will predict feature 2 from feature 1-n etc. 
+The authors propose a deep learning framework for learning causal graph structure in observational time series data. The proposed framework, referred to as TCDF uses attention-based convolutional neural networks. The framework can be used not only for discoverig causal relations but also for determining the time-delay between cause and effect. TCDF consists of multiple CNN's, where each network recieves all input time series and each network is then trained to predict a different time series, based on all input time series. E.g. network 1 will predict feature 1 from features 1 to n, network 2 will predict feature 2 from feature 1 to n etc. 
 
 
 ## Framework
