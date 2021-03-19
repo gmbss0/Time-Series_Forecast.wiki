@@ -13,7 +13,9 @@ To increase the receptive field TCN needs to become deeper, which complicates tr
 <p align ="center">
  <img src=https://user-images.githubusercontent.com/62936465/111792437-8cac4600-88c4-11eb-80fe-6487b4c1ba00.png>
 </p>
+
 ## Results
 The results presented in this paper show that TCN's outperform generic RNN architectures like GRUs and LSTMs on a variety of tasks. Furthermore, TCN's exhibit longer memory, in the sense of being able to deal with long-range dependencies, than recurrent architectures with same capacity.
+
 ## References
 * [TCN paper](https://arxiv.org/pdf/1803.01271.pdf)
