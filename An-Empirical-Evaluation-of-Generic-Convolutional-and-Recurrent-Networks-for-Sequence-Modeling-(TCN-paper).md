@@ -9,8 +9,11 @@ TCN is a 1D-Fully-Convolutional-Network with causal convolutions. Moreover, foll
 
 To increase the receptive field TCN needs to become deeper, which complicates training. Thus, the authors make use of residual connections.The computation in each residual block is: two causal convolutions each followed by weight normalization, ReLU and Dropout. Here, Weight normalization normalizes the activation to a layer batch-wise. The residual block of the TCN architecture is summarised below, together with the concept of exponentially increasing dilation. Finally, a TCN is constructed by stacking n residual blocks with increasing dilation. 
 
+
 <p align ="center">
  <img src=https://user-images.githubusercontent.com/62936465/111792437-8cac4600-88c4-11eb-80fe-6487b4c1ba00.png>
 </p>
 ## Results
 The results presented in this paper show that TCN's outperform generic RNN architectures like GRUs and LSTMs on a variety of tasks. Furthermore, TCN's exhibit longer memory, in the sense of being able to deal with long-range dependencies, than recurrent architectures with same capacity.
+## References
+* [TCN paper](https://arxiv.org/pdf/1803.01271.pdf)
